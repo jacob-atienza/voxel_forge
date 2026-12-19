@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "name": "Bubble_Test_Tube",
+  "description": "A short, sturdy glass test tube resting in a dark gray metallic holder, containing bubbling green liquid and topped with a cork stopper.",
+  "shape": [
+    64,
+    64,
+    64
+  ],
+  "voxel_scale": 0.1,
+  "palette": [
+    "#2F2F2F",
+    "#1A1A1A",
+    "#FFFFFF",
+    "#00FF41",
+    "#008F11",
+    "#C19A6B",
+    "#A07A48"
+  ],
+  "materials": {
+    "matte": {
+      "name": "matte",
+      "opacity": 1.0,
+      "roughness": 0.8,
+      "emission": 0.0
+    },
+    "glass": {
+      "name": "glass",
+      "opacity": 0.2,
+      "roughness": 0.1,
+      "emission": 0.0
+    }
+  },
+  "components": {},
+  "attachments": {},
+  "references": []
+}

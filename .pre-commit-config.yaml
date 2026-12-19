@@ -1,0 +1,23 @@
+repos:
+  - repo: local
+    hooks:
+      - id: ruff
+        name: Ruff lint
+        entry: python -m uv run --locked ruff check
+        language: system
+        types: [python]
+      - id: ruff-format
+        name: Ruff format
+        entry: python -m uv run --locked ruff format --check
+        language: system
+        types: [python]
+      - id: pyright
+        name: Pyright
+        entry: python -m uv run --locked pyright
+        language: system
+        pass_filenames: false
+      - id: pytest
+        name: Pytest local suite
+        entry: python -m uv run --locked pytest -m "not blender and not provider"
+        language: system
+        pass_filenames: false

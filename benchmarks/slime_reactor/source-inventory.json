@@ -1,0 +1,39 @@
+{
+  "source_locations": [
+    "User Downloads/slime_reactor.fbx",
+    "Local supplied campus/slime reference boards and earlier screenshots"
+  ],
+  "retention": "References ignored; hashes and authored fixtures retained",
+  "files": [
+    {
+      "name": "campus-board.jpg",
+      "bytes": 726995,
+      "sha256": "d60504460e2900a1ed91bb92e8e39eb38824bbdf559e9e414d4a037e36ace788"
+    },
+    {
+      "name": "slime_reactor.fbx",
+      "bytes": 131964,
+      "sha256": "5a0ca1fab9697ffba3a924637a8cb4be4a2dd3ee0b242c2128083d249514062d"
+    },
+    {
+      "name": "slime_vat_mesh_back34.jpg",
+      "bytes": 157494,
+      "sha256": "7e5d15a6a85cd3f145cabf5f86e4b81084cfb87e6acad29685b6e4848cffef21"
+    },
+    {
+      "name": "slime_vat_mesh_context.jpg",
+      "bytes": 133505,
+      "sha256": "af6dc998d17a5722898b9abaaa1d2b328fb28f4a96c0913b4c1286b6839c95a9"
+    },
+    {
+      "name": "slime_vat_mesh_front34.jpg",
+      "bytes": 144930,
+      "sha256": "955fbce921932c1f39894a6d3d32618cd18a8634112bc295155e91f75b64a7f1"
+    },
+    {
+      "name": "slime_vat_reference_1794884107499.jpg",
+      "bytes": 332867,
+      "sha256": "eaeb43d399aba9ec868699ff3c4f07290a5f4abe906af98656b57cf2ddb91322"
+    }
+  ]
+}

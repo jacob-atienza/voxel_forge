@@ -1,0 +1,17 @@
+[generation]
+provider = "auto"
+preset = "standard"
+iterations = 3
+minimum_iterations = 1
+calls = 7
+request_timeout = 300
+session_seconds = 600
+quality_threshold = 8.5
+min_improvement = 0.2
+plateau_patience = 2
+# API mode additionally requires explicit environment credentials and nonzero
+# configured USD pricing/budget. Existing ChatGPT CLI login uses account quotas.
+max_cost = 0
+input_price = 0
+output_price = 0
+image_cost = 0

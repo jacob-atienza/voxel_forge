@@ -1,0 +1,140 @@
+[
+  {
+    "op": "add",
+    "component": "Canopy",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        22,
+        48,
+        49
+      ],
+      "maximum": [
+        29,
+        50,
+        56
+      ],
+      "bevel": 1
+    },
+    "palette": 15,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Canopy",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        32,
+        47,
+        54
+      ],
+      "maximum": [
+        39,
+        50,
+        59
+      ],
+      "bevel": 1
+    },
+    "palette": 16,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Canopy",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        17,
+        35,
+        41
+      ],
+      "maximum": [
+        23,
+        38,
+        48
+      ],
+      "bevel": 1
+    },
+    "palette": 16,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Canopy",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        40,
+        35,
+        44
+      ],
+      "maximum": [
+        47,
+        38,
+        51
+      ],
+      "bevel": 1
+    },
+    "palette": 14,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Canopy",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        29,
+        42,
+        65
+      ],
+      "maximum": [
+        37,
+        44,
+        70
+      ],
+      "bevel": 1
+    },
+    "palette": 17,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Trunk",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        28,
+        31,
+        9
+      ],
+      "maximum": [
+        30,
+        33,
+        22
+      ]
+    },
+    "palette": 13,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Trunk",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        33,
+        31,
+        24
+      ],
+      "maximum": [
+        35,
+        32,
+        31
+      ]
+    },
+    "palette": 19,
+    "overlap": "replace"
+  }
+]

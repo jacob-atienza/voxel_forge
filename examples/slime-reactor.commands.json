@@ -1,0 +1,2010 @@
+[
+  {
+    "op": "create_component",
+    "name": "StaticBody",
+    "pivot": [
+      32,
+      24,
+      0
+    ],
+    "animated": false
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        9,
+        10,
+        0
+      ],
+      "maximum": [
+        17,
+        18,
+        4
+      ],
+      "bevel": 1,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        10,
+        11,
+        4
+      ],
+      "maximum": [
+        16,
+        17,
+        6
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 4,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        9,
+        32,
+        0
+      ],
+      "maximum": [
+        17,
+        40,
+        4
+      ],
+      "bevel": 1,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        10,
+        33,
+        4
+      ],
+      "maximum": [
+        16,
+        39,
+        6
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 4,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        47,
+        10,
+        0
+      ],
+      "maximum": [
+        55,
+        18,
+        4
+      ],
+      "bevel": 1,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        48,
+        11,
+        4
+      ],
+      "maximum": [
+        54,
+        17,
+        6
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 4,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        47,
+        32,
+        0
+      ],
+      "maximum": [
+        55,
+        40,
+        4
+      ],
+      "bevel": 1,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        48,
+        33,
+        4
+      ],
+      "maximum": [
+        54,
+        39,
+        6
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 4,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        6,
+        7,
+        5
+      ],
+      "maximum": [
+        58,
+        43,
+        8
+      ],
+      "bevel": 1,
+      "wall": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        7,
+        8,
+        8
+      ],
+      "maximum": [
+        57,
+        42,
+        20
+      ],
+      "bevel": 1,
+      "wall": 0
+    },
+    "palette": 0,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        6,
+        7,
+        19
+      ],
+      "maximum": [
+        58,
+        43,
+        22
+      ],
+      "bevel": 1,
+      "wall": 0
+    },
+    "palette": 1,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        8,
+        9,
+        22
+      ],
+      "maximum": [
+        56,
+        41,
+        23
+      ],
+      "bevel": 1,
+      "wall": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        13,
+        6,
+        9
+      ],
+      "maximum": [
+        38,
+        8,
+        18
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        15,
+        5,
+        10
+      ],
+      "maximum": [
+        36,
+        7,
+        17
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        17,
+        4,
+        11
+      ],
+      "maximum": [
+        34,
+        5,
+        12
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 5,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        17,
+        4,
+        14
+      ],
+      "maximum": [
+        34,
+        5,
+        15
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 5,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        42,
+        6,
+        10
+      ],
+      "maximum": [
+        52,
+        8,
+        17
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 1,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        44,
+        5,
+        12
+      ],
+      "maximum": [
+        46,
+        6,
+        16
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 6,
+    "material": "glow",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        48,
+        5,
+        12
+      ],
+      "maximum": [
+        50,
+        6,
+        16
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 6,
+    "material": "glow",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        9,
+        6,
+        6
+      ],
+      "maximum": [
+        11,
+        7,
+        8
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        9,
+        6,
+        19
+      ],
+      "maximum": [
+        11,
+        7,
+        21
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        53,
+        6,
+        6
+      ],
+      "maximum": [
+        55,
+        7,
+        8
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "StaticBody",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        53,
+        6,
+        19
+      ],
+      "maximum": [
+        55,
+        7,
+        21
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "create_component",
+    "name": "Chamber",
+    "pivot": [
+      23,
+      26,
+      23
+    ],
+    "animated": false
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "cylinder",
+      "center": [
+        23,
+        26
+      ],
+      "radius": 14,
+      "start": 23,
+      "end": 25,
+      "wall": 0,
+      "axis": 2
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "cylinder",
+      "center": [
+        23,
+        26
+      ],
+      "radius": 15,
+      "start": 25,
+      "end": 28,
+      "wall": 0,
+      "axis": 2
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "cylinder",
+      "center": [
+        23,
+        26
+      ],
+      "radius": 13,
+      "start": 28,
+      "end": 51,
+      "wall": 1,
+      "axis": 2
+    },
+    "palette": 9,
+    "material": "glass",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "cylinder",
+      "center": [
+        23,
+        26
+      ],
+      "radius": 15,
+      "start": 51,
+      "end": 54,
+      "wall": 0,
+      "axis": 2
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "cylinder",
+      "center": [
+        23,
+        26
+      ],
+      "radius": 14,
+      "start": 54,
+      "end": 56,
+      "wall": 0,
+      "axis": 2
+    },
+    "palette": 1,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "cylinder",
+      "center": [
+        23,
+        26
+      ],
+      "radius": 12,
+      "start": 56,
+      "end": 59,
+      "wall": 0,
+      "axis": 2
+    },
+    "palette": 0,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "cylinder",
+      "center": [
+        23,
+        26
+      ],
+      "radius": 10,
+      "start": 59,
+      "end": 60,
+      "wall": 0,
+      "axis": 2
+    },
+    "palette": 1,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        11,
+        19,
+        27
+      ],
+      "maximum": [
+        13,
+        21,
+        52
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        10,
+        18,
+        26
+      ],
+      "maximum": [
+        14,
+        22,
+        29
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        10,
+        18,
+        50
+      ],
+      "maximum": [
+        14,
+        22,
+        53
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        34,
+        19,
+        27
+      ],
+      "maximum": [
+        36,
+        21,
+        52
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        33,
+        18,
+        26
+      ],
+      "maximum": [
+        37,
+        22,
+        29
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        33,
+        18,
+        50
+      ],
+      "maximum": [
+        37,
+        22,
+        53
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        11,
+        32,
+        27
+      ],
+      "maximum": [
+        13,
+        34,
+        52
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        10,
+        31,
+        26
+      ],
+      "maximum": [
+        14,
+        35,
+        29
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        10,
+        31,
+        50
+      ],
+      "maximum": [
+        14,
+        35,
+        53
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        34,
+        32,
+        27
+      ],
+      "maximum": [
+        36,
+        34,
+        52
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        33,
+        31,
+        26
+      ],
+      "maximum": [
+        37,
+        35,
+        29
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        33,
+        31,
+        50
+      ],
+      "maximum": [
+        37,
+        35,
+        53
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        17,
+        23,
+        60
+      ],
+      "maximum": [
+        20,
+        29,
+        61
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        27,
+        23,
+        60
+      ],
+      "maximum": [
+        30,
+        29,
+        61
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "create_component",
+    "name": "Slime",
+    "pivot": [
+      23,
+      26,
+      31
+    ],
+    "animated": true
+  },
+  {
+    "op": "add",
+    "component": "Slime",
+    "selection": {
+      "kind": "cylinder",
+      "center": [
+        23,
+        26
+      ],
+      "radius": 10,
+      "start": 28,
+      "end": 32,
+      "wall": 0,
+      "axis": 2
+    },
+    "palette": 5,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Slime",
+    "selection": {
+      "kind": "ellipsoid",
+      "center": [
+        23,
+        26,
+        35
+      ],
+      "radii": [
+        10,
+        9,
+        8
+      ]
+    },
+    "palette": 5,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Slime",
+    "selection": {
+      "kind": "ellipsoid",
+      "center": [
+        18,
+        24,
+        39
+      ],
+      "radii": [
+        4,
+        4,
+        5
+      ]
+    },
+    "palette": 5,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Slime",
+    "selection": {
+      "kind": "ellipsoid",
+      "center": [
+        29,
+        27,
+        38
+      ],
+      "radii": [
+        3,
+        4,
+        4
+      ]
+    },
+    "palette": 5,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Slime",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        18,
+        17,
+        34
+      ],
+      "maximum": [
+        21,
+        19,
+        38
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Slime",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        26,
+        17,
+        34
+      ],
+      "maximum": [
+        29,
+        19,
+        38
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Slime",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        19,
+        16,
+        36
+      ],
+      "maximum": [
+        20,
+        17,
+        37
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 10,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Slime",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        27,
+        16,
+        36
+      ],
+      "maximum": [
+        28,
+        17,
+        37
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 10,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Slime",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        22,
+        17,
+        32
+      ],
+      "maximum": [
+        25,
+        18,
+        33
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Slime",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        16,
+        18,
+        33
+      ],
+      "maximum": [
+        18,
+        19,
+        34
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 7,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Slime",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        29,
+        18,
+        33
+      ],
+      "maximum": [
+        31,
+        19,
+        34
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 7,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "create_component",
+    "name": "Bubbles",
+    "pivot": [
+      23,
+      26,
+      40
+    ],
+    "animated": true
+  },
+  {
+    "op": "add",
+    "component": "Bubbles",
+    "selection": {
+      "kind": "ellipsoid",
+      "center": [
+        17,
+        26,
+        46
+      ],
+      "radii": [
+        2,
+        2,
+        2
+      ]
+    },
+    "palette": 6,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Bubbles",
+    "selection": {
+      "kind": "ellipsoid",
+      "center": [
+        28,
+        26,
+        47
+      ],
+      "radii": [
+        2,
+        2,
+        2
+      ]
+    },
+    "palette": 6,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Bubbles",
+    "selection": {
+      "kind": "ellipsoid",
+      "center": [
+        25,
+        30,
+        43
+      ],
+      "radii": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    },
+    "palette": 6,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "create_component",
+    "name": "ControlTower",
+    "pivot": [
+      47,
+      31,
+      23
+    ],
+    "animated": false
+  },
+  {
+    "op": "add",
+    "component": "ControlTower",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        40,
+        25,
+        23
+      ],
+      "maximum": [
+        54,
+        39,
+        43
+      ],
+      "bevel": 1,
+      "wall": 0
+    },
+    "palette": 0,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "ControlTower",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        39,
+        24,
+        42
+      ],
+      "maximum": [
+        55,
+        40,
+        44
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 1,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "ControlTower",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        42,
+        27,
+        44
+      ],
+      "maximum": [
+        52,
+        37,
+        47
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "ControlTower",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        41,
+        26,
+        47
+      ],
+      "maximum": [
+        53,
+        38,
+        49
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "create_component",
+    "name": "ControlPanel",
+    "pivot": [
+      47,
+      19,
+      23
+    ],
+    "animated": false
+  },
+  {
+    "op": "add",
+    "component": "ControlPanel",
+    "selection": {
+      "kind": "mask",
+      "rows": [
+        "......######",
+        ".....#######",
+        "....########",
+        "...#########",
+        "..##########",
+        ".###########",
+        "############"
+      ],
+      "origin": [
+        40,
+        12,
+        23
+      ],
+      "depth": 11,
+      "axis": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "ControlPanel",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        41,
+        11,
+        24
+      ],
+      "maximum": [
+        51,
+        13,
+        30
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "ControlPanel",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        42,
+        10,
+        26
+      ],
+      "maximum": [
+        46,
+        11,
+        28
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 9,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "ControlPanel",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        42,
+        9,
+        26
+      ],
+      "maximum": [
+        45,
+        10,
+        27
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 6,
+    "material": "glow",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "ControlPanel",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        47,
+        10,
+        25
+      ],
+      "maximum": [
+        48,
+        11,
+        27
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 7,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "ControlPanel",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        49,
+        10,
+        25
+      ],
+      "maximum": [
+        50,
+        11,
+        27
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 8,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "create_component",
+    "name": "GaugeNeedle",
+    "pivot": [
+      47,
+      24,
+      37
+    ],
+    "animated": true
+  },
+  {
+    "op": "add",
+    "component": "ControlTower",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        42,
+        24,
+        33
+      ],
+      "maximum": [
+        52,
+        25,
+        41
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "ControlTower",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        43,
+        23,
+        34
+      ],
+      "maximum": [
+        51,
+        24,
+        40
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "ControlTower",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        44,
+        22,
+        35
+      ],
+      "maximum": [
+        50,
+        23,
+        39
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 9,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "GaugeNeedle",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        47,
+        21,
+        36
+      ],
+      "maximum": [
+        48,
+        22,
+        39
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 7,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "create_component",
+    "name": "IndicatorLights",
+    "pivot": [
+      47,
+      24,
+      31
+    ],
+    "animated": true
+  },
+  {
+    "op": "add",
+    "component": "IndicatorLights",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        42,
+        23,
+        30
+      ],
+      "maximum": [
+        44,
+        24,
+        32
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 7,
+    "material": "glow",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "IndicatorLights",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        46,
+        23,
+        30
+      ],
+      "maximum": [
+        48,
+        24,
+        32
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 8,
+    "material": "glow",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "IndicatorLights",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        50,
+        23,
+        30
+      ],
+      "maximum": [
+        52,
+        24,
+        32
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 5,
+    "material": "glow",
+    "overlap": "replace"
+  },
+  {
+    "op": "create_component",
+    "name": "Pipe",
+    "pivot": [
+      47,
+      32,
+      49
+    ],
+    "animated": false
+  },
+  {
+    "op": "add",
+    "component": "Pipe",
+    "selection": {
+      "kind": "pipe",
+      "points": [
+        [
+          47,
+          32,
+          49
+        ],
+        [
+          47,
+          32,
+          64
+        ],
+        [
+          43,
+          32,
+          68
+        ],
+        [
+          33,
+          32,
+          68
+        ],
+        [
+          28,
+          32,
+          63
+        ],
+        [
+          28,
+          30,
+          59
+        ]
+      ],
+      "radius": 2.5,
+      "square": true
+    },
+    "palette": 0,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Pipe",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        43,
+        28,
+        50
+      ],
+      "maximum": [
+        51,
+        36,
+        52
+      ],
+      "bevel": 1,
+      "wall": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Pipe",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        43,
+        28,
+        59
+      ],
+      "maximum": [
+        51,
+        36,
+        61
+      ],
+      "bevel": 1,
+      "wall": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Pipe",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        36,
+        28,
+        64
+      ],
+      "maximum": [
+        39,
+        36,
+        72
+      ],
+      "bevel": 1,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Pipe",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        35,
+        28,
+        64
+      ],
+      "maximum": [
+        36,
+        36,
+        72
+      ],
+      "bevel": 1,
+      "wall": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Pipe",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        39,
+        28,
+        64
+      ],
+      "maximum": [
+        40,
+        36,
+        72
+      ],
+      "bevel": 1,
+      "wall": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "create_component",
+    "name": "CoolingManifold",
+    "pivot": [
+      57,
+      30,
+      14
+    ],
+    "animated": false
+  },
+  {
+    "op": "add",
+    "component": "CoolingManifold",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        57,
+        25,
+        10
+      ],
+      "maximum": [
+        60,
+        38,
+        18
+      ],
+      "bevel": 1,
+      "wall": 0
+    },
+    "palette": 3,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "CoolingManifold",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        60,
+        26,
+        11
+      ],
+      "maximum": [
+        61,
+        28,
+        17
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "CoolingManifold",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        60,
+        30,
+        11
+      ],
+      "maximum": [
+        61,
+        32,
+        17
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "CoolingManifold",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        60,
+        34,
+        11
+      ],
+      "maximum": [
+        61,
+        36,
+        17
+      ],
+      "bevel": 0,
+      "wall": 0
+    },
+    "palette": 2,
+    "material": "matte",
+    "overlap": "replace"
+  },
+  {
+    "op": "attach",
+    "name": "BaseNode",
+    "attachment": {
+      "component": "StaticBody",
+      "position": [
+        32,
+        24,
+        0
+      ]
+    }
+  },
+  {
+    "op": "attach",
+    "name": "OutputPoint",
+    "attachment": {
+      "component": "Chamber",
+      "position": [
+        23,
+        26,
+        62
+      ]
+    }
+  },
+  {
+    "op": "attach",
+    "name": "FXNode",
+    "attachment": {
+      "component": "Slime",
+      "position": [
+        23,
+        26,
+        43
+      ]
+    }
+  },
+  {
+    "op": "attach",
+    "name": "InteractionPoint",
+    "attachment": {
+      "component": "ControlPanel",
+      "position": [
+        47,
+        10,
+        27
+      ]
+    }
+  }
+]

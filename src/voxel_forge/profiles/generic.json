@@ -1,0 +1,43 @@
+{
+  "name": "generic",
+  "style": "Intentional voxel art with a clear multi-view silhouette.",
+  "voxel_style": "chunky-voxel",
+  "preferred_resolution": 64,
+  "technical_resolution": 64,
+  "artistic_resolution": 32,
+  "minimum_feature_size": 2,
+  "major_alignment": 2,
+  "fine_detail_exceptions": [
+    "buttons",
+    "indicators",
+    "vents",
+    "gauge needles",
+    "facial features",
+    "fasteners"
+  ],
+  "geometry_principles": [
+    "Reason about the entire 3D form",
+    "Align major masses to major_alignment increments unless the prompt specifies high-resolution sculpting",
+    "Use stepped forms and clear component hierarchy",
+    "Finish hidden surfaces"
+  ],
+  "evaluation": [
+    "Voxel style adherence",
+    "Silhouette and proportions",
+    "Artistic craftsmanship",
+    "Concept fidelity",
+    "Palette and materials",
+    "Multi-view readability"
+  ],
+  "evaluation_weights": {
+    "voxel_style_adherence": 0.25,
+    "silhouette_and_proportions": 0.20,
+    "artistic_craftsmanship": 0.20,
+    "concept_fidelity": 0.15,
+    "palette_and_materials": 0.10,
+    "multi_angle_completeness": 0.10
+  },
+  "acceptance_threshold": 8.5,
+  "style_adherence_threshold": 8.5,
+  "minimum_criterion_threshold": 7.0
+}

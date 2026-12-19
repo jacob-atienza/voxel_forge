@@ -1,0 +1,451 @@
+{
+  "objects": 95,
+  "vertices": 2958,
+  "triangles": 1620,
+  "dimensions": [
+    3.36899995803833,
+    2.2049999237060547,
+    4.420000076293945
+  ],
+  "bounds": [
+    [
+      -1.718999981880188,
+      -1.1799999475479126,
+      -1.0490732726964325e-08
+    ],
+    [
+      1.649999976158142,
+      1.024999976158142,
+      4.420000076293945
+    ]
+  ],
+  "materials": {
+    "sage painted casing": {
+      "name": "sage painted casing",
+      "diffuse": [
+        0.25015828013420105,
+        0.5647115111351013,
+        0.31398871541023254,
+        1.0
+      ],
+      "nodes": [
+        {
+          "type": "BSDF_PRINCIPLED",
+          "inputs": {
+            "Base Color": [
+              0.25015828013420105,
+              0.5647115111351013,
+              0.31398871541023254,
+              1.0
+            ],
+            "Roughness": 0.75,
+            "Alpha": 1.0,
+            "Transmission Weight": 0.0
+          }
+        },
+        {
+          "type": "OUTPUT_MATERIAL",
+          "inputs": {}
+        },
+        {
+          "type": "NORMAL_MAP",
+          "inputs": {}
+        }
+      ]
+    },
+    "light sage edges": {
+      "name": "light sage edges",
+      "diffuse": [
+        0.37123769521713257,
+        0.6038273572921753,
+        0.41788506507873535,
+        1.0
+      ],
+      "nodes": [
+        {
+          "type": "BSDF_PRINCIPLED",
+          "inputs": {
+            "Base Color": [
+              0.37123769521713257,
+              0.6038273572921753,
+              0.41788506507873535,
+              1.0
+            ],
+            "Roughness": 0.800000011920929,
+            "Alpha": 1.0,
+            "Transmission Weight": 0.0
+          }
+        },
+        {
+          "type": "OUTPUT_MATERIAL",
+          "inputs": {}
+        },
+        {
+          "type": "NORMAL_MAP",
+          "inputs": {}
+        }
+      ]
+    },
+    "ivory structural bands": {
+      "name": "ivory structural bands",
+      "diffuse": [
+        0.7991027235984802,
+        0.7991027235984802,
+        0.5457244515419006,
+        1.0
+      ],
+      "nodes": [
+        {
+          "type": "BSDF_PRINCIPLED",
+          "inputs": {
+            "Base Color": [
+              0.7991027235984802,
+              0.7991027235984802,
+              0.5457244515419006,
+              1.0
+            ],
+            "Roughness": 0.800000011920929,
+            "Alpha": 1.0,
+            "Transmission Weight": 0.0
+          }
+        },
+        {
+          "type": "OUTPUT_MATERIAL",
+          "inputs": {}
+        },
+        {
+          "type": "NORMAL_MAP",
+          "inputs": {}
+        }
+      ]
+    },
+    "charcoal fittings": {
+      "name": "charcoal fittings",
+      "diffuse": [
+        0.0666259378194809,
+        0.06847816705703735,
+        0.07421357184648514,
+        1.0
+      ],
+      "nodes": [
+        {
+          "type": "BSDF_PRINCIPLED",
+          "inputs": {
+            "Base Color": [
+              0.0666259378194809,
+              0.06847816705703735,
+              0.07421357184648514,
+              1.0
+            ],
+            "Roughness": 0.699999988079071,
+            "Alpha": 1.0,
+            "Transmission Weight": 0.0
+          }
+        },
+        {
+          "type": "OUTPUT_MATERIAL",
+          "inputs": {}
+        },
+        {
+          "type": "NORMAL_MAP",
+          "inputs": {}
+        }
+      ]
+    },
+    "luminous lime": {
+      "name": "luminous lime",
+      "diffuse": [
+        0.41788506507873535,
+        0.9473065137863159,
+        0.07421357184648514,
+        1.0
+      ],
+      "nodes": [
+        {
+          "type": "BSDF_PRINCIPLED",
+          "inputs": {
+            "Base Color": [
+              0.41788506507873535,
+              0.9473065137863159,
+              0.07421357184648514,
+              1.0
+            ],
+            "Roughness": 0.550000011920929,
+            "Alpha": 1.0,
+            "Transmission Weight": 0.0
+          }
+        },
+        {
+          "type": "OUTPUT_MATERIAL",
+          "inputs": {}
+        },
+        {
+          "type": "NORMAL_MAP",
+          "inputs": {}
+        }
+      ]
+    },
+    "dark display glass": {
+      "name": "dark display glass",
+      "diffuse": [
+        0.024157632142305374,
+        0.05448027700185776,
+        0.05126945674419403,
+        1.0
+      ],
+      "nodes": [
+        {
+          "type": "BSDF_PRINCIPLED",
+          "inputs": {
+            "Base Color": [
+              0.024157632142305374,
+              0.05448027700185776,
+              0.05126945674419403,
+              1.0
+            ],
+            "Roughness": 0.4000000059604645,
+            "Alpha": 1.0,
+            "Transmission Weight": 0.0
+          }
+        },
+        {
+          "type": "OUTPUT_MATERIAL",
+          "inputs": {}
+        },
+        {
+          "type": "NORMAL_MAP",
+          "inputs": {}
+        }
+      ]
+    },
+    "transparent green chamber": {
+      "name": "transparent green chamber",
+      "diffuse": [
+        0.31398871541023254,
+        0.8069522380828857,
+        0.2541520893573761,
+        1.0
+      ],
+      "nodes": [
+        {
+          "type": "BSDF_PRINCIPLED",
+          "inputs": {
+            "Base Color": [
+              0.31398871541023254,
+              0.8069522380828857,
+              0.2541520893573761,
+              1.0
+            ],
+            "Roughness": 0.15000000596046448,
+            "Alpha": 0.23000000417232513,
+            "Transmission Weight": 0.0
+          }
+        },
+        {
+          "type": "OUTPUT_MATERIAL",
+          "inputs": {}
+        },
+        {
+          "type": "NORMAL_MAP",
+          "inputs": {}
+        }
+      ]
+    },
+    "coral button": {
+      "name": "coral button",
+      "diffuse": [
+        0.8549926280975342,
+        0.15592646598815918,
+        0.16202937066555023,
+        1.0
+      ],
+      "nodes": [
+        {
+          "type": "BSDF_PRINCIPLED",
+          "inputs": {
+            "Base Color": [
+              0.8549926280975342,
+              0.15592646598815918,
+              0.16202937066555023,
+              1.0
+            ],
+            "Roughness": 0.699999988079071,
+            "Alpha": 1.0,
+            "Transmission Weight": 0.0
+          }
+        },
+        {
+          "type": "OUTPUT_MATERIAL",
+          "inputs": {}
+        },
+        {
+          "type": "NORMAL_MAP",
+          "inputs": {}
+        }
+      ]
+    },
+    "amber button": {
+      "name": "amber button",
+      "diffuse": [
+        0.9473065137863159,
+        0.6514056324958801,
+        0.07036009430885315,
+        1.0
+      ],
+      "nodes": [
+        {
+          "type": "BSDF_PRINCIPLED",
+          "inputs": {
+            "Base Color": [
+              0.9473065137863159,
+              0.6514056324958801,
+              0.07036009430885315,
+              1.0
+            ],
+            "Roughness": 0.699999988079071,
+            "Alpha": 1.0,
+            "Transmission Weight": 0.0
+          }
+        },
+        {
+          "type": "OUTPUT_MATERIAL",
+          "inputs": {}
+        },
+        {
+          "type": "NORMAL_MAP",
+          "inputs": {}
+        }
+      ]
+    },
+    "bright green specimen": {
+      "name": "bright green specimen",
+      "diffuse": [
+        0.2581828534603119,
+        0.637596845626831,
+        0.045186202973127365,
+        1.0
+      ],
+      "nodes": [
+        {
+          "type": "BSDF_PRINCIPLED",
+          "inputs": {
+            "Base Color": [
+              0.2581828534603119,
+              0.637596845626831,
+              0.045186202973127365,
+              1.0
+            ],
+            "Roughness": 0.6499999761581421,
+            "Alpha": 1.0,
+            "Transmission Weight": 0.0
+          }
+        },
+        {
+          "type": "OUTPUT_MATERIAL",
+          "inputs": {}
+        },
+        {
+          "type": "NORMAL_MAP",
+          "inputs": {}
+        }
+      ]
+    }
+  },
+  "components": [
+    "main rectangular chassis",
+    "top deck",
+    "lower ivory sill",
+    "front left foot",
+    "front right foot",
+    "back left foot",
+    "back right foot",
+    "left front bumper",
+    "right front bumper",
+    "left bumper fastener",
+    "right bumper fastener",
+    "front vent recess",
+    "vent frame top",
+    "vent frame bottom",
+    "vent frame left",
+    "vent frame right",
+    "vent glowing slot top",
+    "vent glowing slot middle",
+    "vent glowing slot bottom",
+    "right indicator housing",
+    "indicator left",
+    "indicator right",
+    "left side vent plate",
+    "left side vent slit one",
+    "left side vent slit two",
+    "left side vent slit three",
+    "upper left corner trim",
+    "upper right corner trim",
+    "pump pedestal",
+    "pump shoulder",
+    "pump vertical ivory stripe",
+    "pump side display backing",
+    "pump upper glowing window",
+    "pump lower glowing window",
+    "pump front bolt one",
+    "pump front bolt two",
+    "pipe base charcoal socket",
+    "pipe base ivory collar",
+    "vertical glass supply pipe",
+    "vertical luminous pipe core",
+    "stepped elbow lower",
+    "elbow green core",
+    "stepped elbow upper",
+    "horizontal transparent transfer pipe",
+    "horizontal luminous pipe core",
+    "elbow ivory coupling",
+    "elbow charcoal compression band",
+    "tank ivory inlet collar",
+    "tank charcoal inlet band",
+    "sloped ivory control console",
+    "console dark display",
+    "display bar small",
+    "display bar medium",
+    "display bar tall",
+    "red console button",
+    "yellow console button",
+    "green console button",
+    "lever socket",
+    "upright lever shaft",
+    "lime lever grip",
+    "tank lower ivory flange",
+    "faceted transparent specimen vessel",
+    "tank glass left edge rib",
+    "tank glass right edge rib",
+    "specimen lower rounded mass",
+    "specimen top rounded mass",
+    "specimen left square eye",
+    "specimen right square eye",
+    "smile left pixel",
+    "smile bottom pixel",
+    "smile right pixel",
+    "slime top voxel left",
+    "slime top voxel right",
+    "slime side voxel left",
+    "slime side voxel right",
+    "floating cube upper left",
+    "floating cube center",
+    "floating cube upper right",
+    "floating cube right",
+    "specimen bottom voxel one",
+    "specimen bottom voxel two",
+    "tank upper wide ivory band",
+    "tank lid ivory rim",
+    "tank lid green crown",
+    "front lid clamp",
+    "left lid clamp",
+    "right lid clamp",
+    "rear lid clamp",
+    "lower right tank clamp",
+    "upper reactor neck",
+    "neck front window dark inset",
+    "neck front luminous window",
+    "neck second luminous window",
+    "neck ivory cap flange",
+    "neck sage top cap"
+  ]
+}

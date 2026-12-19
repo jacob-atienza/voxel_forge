@@ -1,0 +1,59 @@
+{
+  "name": "unity-hard-surface",
+  "style": "Clean low-poly hard-surface 3D asset for Unity with crisp beveled silhouettes, deliberate paneling, and PBR metallic/roughness contrast.",
+  "voxel_style": "rounded-cubic-low-poly",
+  "preferred_resolution": 64,
+  "technical_resolution": 64,
+  "artistic_resolution": 32,
+  "minimum_feature_size": 1,
+  "major_alignment": 1,
+  "fine_detail_exceptions": [
+    "bevels and chamfers",
+    "fasteners and rivets",
+    "recessed panels and vents",
+    "pipes and conduits",
+    "screens and glowing indicators"
+  ],
+  "geometry_principles": [
+    "Build in real-world Unity meter scale (1.0 unit = 1 meter) resting cleanly at Z=0",
+    "Establish a bold primary silhouette first, then layer secondary armor/housings and tertiary hardware (bolts, vents, handles, pipes)",
+    "Use crisp chamfers/bevels (bevel_width 0.01–0.04m) on hard-surface chassis edges so Unity lighting catches form",
+    "Keep polygon density efficient and faceted (8–16 cylinder segments, triangle count under 8,000)",
+    "Separate independently animatable or replaceable sub-assemblies into named components with meaningful pivots",
+    "Finish all 360-degree elevations including rear service panels, vents, and underside mounting structure"
+  ],
+  "materials": "Cohesive PBR palette with clear contrast between matte painted chassis, brushed metallic hardware, dark structural trim, transparent glass, and restrained emissive accents.",
+  "detail_expectations": "Readable silhouette at gameplay distance with crisp hard-surface panel breaks, recessed cavities, and functional mechanical connectors.",
+  "asset_instructions": [
+    "Target Unity URP/HDRP game-ready proportions and clean hierarchy",
+    "Avoid floating disconnected pieces; anchor every bracket, pipe, and dial into its parent mass",
+    "Use bilateral mirror_x and repeat_part for clean mechanical symmetry"
+  ],
+  "avoid": [
+    "voxel stair-stepping or cubic grid artifacts",
+    "floating or unanchored parts",
+    "high-poly subdivision bloat exceeding the low-poly budget",
+    "unreadable dark muddled materials or overly saturated neon spam",
+    "unfinished blank rear faces"
+  ],
+  "evaluation": [
+    "Hard-surface low-poly style adherence",
+    "Silhouette and proportions",
+    "Bevel, panel, and mechanical craftsmanship",
+    "Concept fidelity",
+    "PBR palette and material contrast",
+    "Multi-angle 360-degree completeness and Unity readiness"
+  ],
+  "evaluation_weights": {
+    "voxel_style_adherence": 0.25,
+    "silhouette_and_proportions": 0.20,
+    "artistic_craftsmanship": 0.20,
+    "concept_fidelity": 0.15,
+    "palette_and_materials": 0.10,
+    "multi_angle_completeness": 0.10
+  },
+  "acceptance_threshold": 8.5,
+  "style_adherence_threshold": 8.5,
+  "minimum_criterion_threshold": 7.0,
+  "export": "Unity FBX/GLB with 1 unit = 1 meter, Y-up, -Z forward, preserved component pivots, and clean UVs."
+}

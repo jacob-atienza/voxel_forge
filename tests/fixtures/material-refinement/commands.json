@@ -1,0 +1,35 @@
+[
+  {
+    "op": "add",
+    "component": "liquid",
+    "selection": {
+      "kind": "voxels",
+      "positions": [
+        [
+          30,
+          30,
+          30
+        ],
+        [
+          34,
+          34,
+          30
+        ],
+        [
+          30,
+          34,
+          30
+        ],
+        [
+          34,
+          30,
+          30
+        ]
+      ]
+    },
+    "palette": null,
+    "material": null,
+    "overlap": "merge",
+    "clear_component": false
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "name": "mutate-a-lab",
+  "style": "Charming chunky voxel art with collectible toy proportions, matte pastel science equipment and blocky campus assets.",
+  "voxel_style": "chunky-voxel",
+  "preferred_resolution": 64,
+  "technical_resolution": 64,
+  "artistic_resolution": 32,
+  "minimum_feature_size": 2,
+  "major_alignment": 2,
+  "fine_detail_exceptions": [
+    "buttons",
+    "indicators",
+    "vents",
+    "gauge needles",
+    "facial features",
+    "fasteners",
+    "thin glass walls"
+  ],
+  "palette": ["#82BBA5", "#B5D8BE", "#F3EBD1", "#344B50", "#A9D577", "#EE9C88", "#E9C76B"],
+  "geometry_principles": [
+    "Strong recognizable silhouette",
+    "Layered cubic construction on 2-voxel major increments",
+    "Stepped cylinders and deliberate cubic transitions (use step=2 on curved forms)",
+    "Purposeful mechanical details using 1-voxel exceptions only for focal accents",
+    "Flat shading without smooth-curve bevel clutter",
+    "Finish every viewing angle",
+    "Separate movable parts"
+  ],
+  "materials": "Matte dominant surfaces; clean lightly tinted glass shells without obscuring interior focal elements; soft restrained emissive accents.",
+  "detail_expectations": "Prioritize intentional chunky proportions and clear component hierarchy before adding focal details.",
+  "asset_instructions": [
+    "Align major structural masses, base trim, chassis bumpers, and chamber rings to 2-voxel increments on the 64x64x64 technical grid.",
+    "Use step=2 on Cylinder, Ellipsoid, Pipe, and rounded Box selections for major curved geometry so curves read as crisp 32-grid voxel steps instead of 1-voxel serrated teeth.",
+    "Reserve 1-voxel fine detail for buttons, indicator lamps, vent slots, gauge needles, facial features, fasteners, and thin hollow glass walls."
+  ],
+  "avoid": [
+    "1-voxel serrated curves on major bodies",
+    "Over-sculpted smooth curves or excessive beveling",
+    "Texture noise",
+    "Excessive neon",
+    "Generic primitive assemblages",
+    "Featureless rear surfaces"
+  ],
+  "evaluation": [
+    "Chunky voxel style adherence (stepped silhouettes, 2-voxel major alignment)",
+    "Silhouette and collectible toy proportions at gameplay scale",
+    "Artistic craftsmanship and deliberate layering",
+    "Concept fidelity without unnecessary complexity",
+    "Cohesive matte pastel palette and readable glass contrast",
+    "Multi-angle completeness and animation pivots"
+  ],
+  "evaluation_weights": {
+    "voxel_style_adherence": 0.25,
+    "silhouette_and_proportions": 0.20,
+    "artistic_craftsmanship": 0.20,
+    "concept_fidelity": 0.15,
+    "palette_and_materials": 0.10,
+    "multi_angle_completeness": 0.10
+  },
+  "acceptance_threshold": 8.5,
+  "style_adherence_threshold": 8.5,
+  "minimum_criterion_threshold": 7.0,
+  "export": "Preserve named components and pivots. Roblox profile is optional."
+}

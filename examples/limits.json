@@ -1,0 +1,13 @@
+{
+  "iterations": 6,
+  "calls": 24,
+  "tool_calls": 10000,
+  "tokens": 2000000,
+  "dollars": 0,
+  "seconds": 1800,
+  "max_grid_axis": 128,
+  "max_output_bytes": 250000000,
+  "input_price": 0,
+  "output_price": 0,
+  "completion_tokens": 8192
+}

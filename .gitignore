@@ -1,0 +1,71 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Python testing, linting, and type-checking caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+test-results.xml
+
+# Node / Web frontend (web/)
+node_modules/
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Runtime outputs, logs, caches, and databases
+outputs/
+.session/
+.jobs/
+.uploads/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*-delivery.zip
+
+# 3D assets, Blender scenes, references, and rendered previews
+*.blend
+*.blend1
+*.blend2
+*.fbx
+*.FBX
+benchmarks/**/previews/
+benchmarks/**/references/
+benchmarks/**/*.fbx
+benchmarks/**/*.blend
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

@@ -1,0 +1,326 @@
+{
+  "coordinate_frame": "centered_xyz",
+  "name": "Mad-Scientist Test Tube Stand",
+  "description": "A chunky, toy-like test tube stand for a lab simulation game. Features a heavy octagonal base with neon-lime trim, a clear glass tube containing bubbling liquid, a glowing core, and a rubber stopper with a pressure valve.",
+  "dominant_silhouette": "A wide, stable octagonal base supporting a vertical, cylindrical glass chamber, topped with a smaller, distinct mechanical stopper.",
+  "component_hierarchy": [
+    "Base",
+    "GlassTube",
+    "LiquidCore",
+    "StopperValve"
+  ],
+  "major_geometric_masses": [
+    "Octagonal base (Box/Box combinations)",
+    "Glass cylinder chamber",
+    "Rubber stopper cylinder"
+  ],
+  "relative_dimensions": "Base is wide and low (approx 30x30x10), Glass tube is central and tall (approx 16x16x30), Stopper is small and functional.",
+  "spatial_relationships": [
+    "Base at bottom, centered. Glass tube rises from the center of the base. Stopper rests atop the glass tube. LiquidCore sits inside the glass tube."
+  ],
+  "effective_artistic_resolution": [
+    32,
+    32,
+    32
+  ],
+  "proportions": "Compact, sturdy, and top-heavy with the glowing tube, fitting a stylized collectible toy aesthetic.",
+  "visible_surfaces": "Top and sides of the base, exterior of the glass tube, top of the rubber stopper.",
+  "inferred_hidden_surfaces": "Bottom of the base (not visible, but modeled), underside of the rubber stopper.",
+  "symmetry": "Radial symmetry around the vertical Z-axis.",
+  "hollow_and_transparent_regions": "The glass cylinder component will be hollowed to allow the liquid interior to be visible. The glass will have a low-opacity material.",
+  "detail_hierarchy": [
+    "Octagonal base trim (neon-lime)",
+    "Glass tube wall thickness",
+    "Bubbling liquid (voxel clusters)",
+    "Core glow (emissive voxel)",
+    "Pressure valve (top detail)"
+  ],
+  "mechanical_details": [],
+  "decorative_details": [],
+  "components": [
+    {
+      "name": "Base",
+      "purpose": "Primary structural foundation",
+      "bounds": [
+        [
+          -16,
+          -16,
+          0
+        ],
+        [
+          16,
+          16,
+          8
+        ]
+      ],
+      "animated": false,
+      "attachment_notes": ""
+    },
+    {
+      "name": "GlassTube",
+      "purpose": "Containment vessel",
+      "bounds": [
+        [
+          -8,
+          -8,
+          8
+        ],
+        [
+          8,
+          8,
+          38
+        ]
+      ],
+      "animated": false,
+      "attachment_notes": ""
+    },
+    {
+      "name": "LiquidCore",
+      "purpose": "Glowing substance",
+      "bounds": [
+        [
+          -6,
+          -6,
+          10
+        ],
+        [
+          6,
+          6,
+          30
+        ]
+      ],
+      "animated": false,
+      "attachment_notes": ""
+    },
+    {
+      "name": "StopperValve",
+      "purpose": "Cap and mechanical detail",
+      "bounds": [
+        [
+          -6,
+          -6,
+          38
+        ],
+        [
+          6,
+          6,
+          44
+        ]
+      ],
+      "animated": true,
+      "attachment_notes": "Pivot at the base of the stopper"
+    }
+  ],
+  "animatable_components": [],
+  "gameplay_attachment_requirements": [],
+  "prohibited_visual_characteristics": [],
+  "spatial_constraints": [
+    "All components contained within a 64x64x64 grid",
+    "Glass tube aligned to center",
+    "Major curves utilize step=2 for chunky aesthetic"
+  ],
+  "visual_objectives": [
+    "Ensure the glass looks hollow and transparent",
+    "Contrast between dark matte base and vibrant neon components",
+    "Maintain readability of the bubbling liquid"
+  ],
+  "palette": [
+    "#344B50",
+    "#A9D577",
+    "#FFFFFF",
+    "#00FFFF",
+    "#2F3B40"
+  ],
+  "materials": {
+    "matte_metal": {
+      "name": "matte_metal",
+      "opacity": 1.0,
+      "roughness": 0.8,
+      "emission": 0.0
+    },
+    "glass_shell": {
+      "name": "glass_shell",
+      "opacity": 0.2,
+      "roughness": 0.1,
+      "emission": 0.0
+    },
+    "glowing_liquid": {
+      "name": "glowing_liquid",
+      "opacity": 0.9,
+      "roughness": 0.5,
+      "emission": 0.5
+    }
+  },
+  "attachments": {},
+  "initial_commands": [
+    {
+      "op": "define_palette",
+      "colors": [
+        "#344B50",
+        "#A9D577",
+        "#FFFFFF",
+        "#00FFFF",
+        "#2F3B40"
+      ]
+    },
+    {
+      "op": "create_component",
+      "name": "Base",
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "animated": false
+    },
+    {
+      "op": "add",
+      "component": "Base",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          -14,
+          -14,
+          0
+        ],
+        "maximum": [
+          14,
+          14,
+          8
+        ],
+        "wall": 0,
+        "bevel": 0,
+        "rounding": 0,
+        "step": 1
+      },
+      "palette": 0,
+      "material": "matte_metal",
+      "overlap": "merge",
+      "clear_component": false
+    },
+    {
+      "op": "create_component",
+      "name": "GlassTube",
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "animated": false
+    },
+    {
+      "op": "add",
+      "component": "GlassTube",
+      "selection": {
+        "kind": "cylinder",
+        "center": [
+          0.0,
+          0.0
+        ],
+        "radius": 8.0,
+        "start": 8,
+        "end": 38,
+        "axis": 2,
+        "wall": 0.0,
+        "step": 2
+      },
+      "palette": 2,
+      "material": "glass_shell",
+      "overlap": "merge",
+      "clear_component": false
+    },
+    {
+      "op": "hollow",
+      "component": "GlassTube",
+      "thickness": 1,
+      "selection": null
+    },
+    {
+      "op": "create_component",
+      "name": "LiquidCore",
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "animated": false
+    },
+    {
+      "op": "add",
+      "component": "LiquidCore",
+      "selection": {
+        "kind": "cylinder",
+        "center": [
+          0.0,
+          0.0
+        ],
+        "radius": 6.0,
+        "start": 10,
+        "end": 28,
+        "axis": 2,
+        "wall": 0.0,
+        "step": 2
+      },
+      "palette": 1,
+      "material": "glowing_liquid",
+      "overlap": "merge",
+      "clear_component": false
+    },
+    {
+      "op": "create_component",
+      "name": "StopperValve",
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "animated": false
+    },
+    {
+      "op": "add",
+      "component": "StopperValve",
+      "selection": {
+        "kind": "cylinder",
+        "center": [
+          0.0,
+          0.0
+        ],
+        "radius": 6.0,
+        "start": 38,
+        "end": 42,
+        "axis": 2,
+        "wall": 0.0,
+        "step": 2
+      },
+      "palette": 4,
+      "material": "matte_metal",
+      "overlap": "merge",
+      "clear_component": false
+    },
+    {
+      "op": "add",
+      "component": "StopperValve",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          -2,
+          -2,
+          42
+        ],
+        "maximum": [
+          2,
+          2,
+          46
+        ],
+        "wall": 0,
+        "bevel": 0,
+        "rounding": 0,
+        "step": 1
+      },
+      "palette": 0,
+      "material": "matte_metal",
+      "overlap": "merge",
+      "clear_component": false
+    }
+  ]
+}

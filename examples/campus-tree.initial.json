@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "name": "campus-tree",
+  "description": "Stylized campus tree with a chunky branching wooden trunk, stepped cubic foliage, coordinated greens and articulated canopy components.",
+  "shape": [
+    64,
+    56,
+    80
+  ],
+  "voxel_scale": 0.1,
+  "palette": [
+    "#82BBA5",
+    "#B5D8BE",
+    "#F3EBD1",
+    "#344B50",
+    "#536B6F",
+    "#A9D577",
+    "#DBEEA4",
+    "#EE9C88",
+    "#E9C76B",
+    "#8DBDC5",
+    "#FFFFFF",
+    "#7EAA65",
+    "#A5734D",
+    "#CD9A63",
+    "#527D49",
+    "#719C51",
+    "#92B95E",
+    "#B1CC77",
+    "#405D38",
+    "#DFB985"
+  ],
+  "materials": {
+    "matte": {
+      "name": "Matte",
+      "opacity": 1.0,
+      "roughness": 0.8,
+      "emission": 0.0
+    },
+    "glass": {
+      "name": "Tinted glass",
+      "opacity": 0.16,
+      "roughness": 0.18,
+      "emission": 0.0
+    },
+    "glow": {
+      "name": "Soft indicator",
+      "opacity": 1.0,
+      "roughness": 0.8,
+      "emission": 0.3
+    }
+  },
+  "components": {},
+  "attachments": {},
+  "references": [
+    "benchmarks/slime_reactor/references/campus-board.jpg"
+  ]
+}

@@ -1,0 +1,976 @@
+{
+  "name": "campus-tree",
+  "description": "Campus tree with cubic interlocking foliage and intentional split branches.",
+  "proportions": "Tall chunky trunk and a broad asymmetric canopy with a stepped crown.",
+  "visible_surfaces": "Layered green cubic leaf masses, exposed branching, roots and sparse grain marks.",
+  "inferred_hidden_surfaces": "Rear canopy lobes, continuing branches, rear bark accents and roots.",
+  "symmetry": "Balanced overall, deliberately unequal leaf clusters and branching directions.",
+  "hollow_and_transparent_regions": "No transparency; gaps under canopy expose branch structure.",
+  "mechanical_details": [],
+  "decorative_details": [
+    "Coordinated green panels",
+    "Descending leaf lobes",
+    "Roots and grain accents"
+  ],
+  "components": [
+    {
+      "name": "Trunk",
+      "purpose": "Trunk",
+      "bounds": [
+        [
+          14,
+          18,
+          0
+        ],
+        [
+          48,
+          40,
+          46
+        ]
+      ],
+      "animated": false,
+      "attachment_notes": "See final manifest"
+    },
+    {
+      "name": "Canopy",
+      "purpose": "Canopy",
+      "bounds": [
+        [
+          8,
+          10,
+          36
+        ],
+        [
+          57,
+          50,
+          76
+        ]
+      ],
+      "animated": true,
+      "attachment_notes": "See final manifest"
+    },
+    {
+      "name": "LeafTips",
+      "purpose": "LeafTips",
+      "bounds": [
+        [
+          13,
+          25,
+          32
+        ],
+        [
+          51,
+          32,
+          40
+        ]
+      ],
+      "animated": true,
+      "attachment_notes": "See final manifest"
+    }
+  ],
+  "spatial_constraints": [
+    "All operations remain inside grid bounds.",
+    "Unique cell ownership; explicit replacement at intentional joins."
+  ],
+  "visual_objectives": [
+    "Readable from front, back and side.",
+    "Cohesive matte palette and clear silhouette at gameplay scale.",
+    "Purposeful details instead of arbitrary primitive combinations."
+  ],
+  "palette": [
+    "#82BBA5",
+    "#B5D8BE",
+    "#F3EBD1",
+    "#344B50",
+    "#536B6F",
+    "#A9D577",
+    "#DBEEA4",
+    "#EE9C88",
+    "#E9C76B",
+    "#8DBDC5",
+    "#FFFFFF",
+    "#7EAA65",
+    "#A5734D",
+    "#CD9A63",
+    "#527D49",
+    "#719C51",
+    "#92B95E",
+    "#B1CC77",
+    "#405D38",
+    "#DFB985"
+  ],
+  "materials": {
+    "matte": {
+      "name": "Matte",
+      "opacity": 1.0,
+      "roughness": 0.8,
+      "emission": 0.0
+    },
+    "glass": {
+      "name": "Tinted glass",
+      "opacity": 0.16,
+      "roughness": 0.18,
+      "emission": 0.0
+    },
+    "glow": {
+      "name": "Soft indicator",
+      "opacity": 1.0,
+      "roughness": 0.8,
+      "emission": 0.3
+    }
+  },
+  "attachments": {
+    "BaseNode": {
+      "component": "Trunk",
+      "position": [
+        31.0,
+        27.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "FXNode": {
+      "component": "Canopy",
+      "position": [
+        31.0,
+        27.0,
+        65.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "initial_commands": [
+    {
+      "op": "create_component",
+      "name": "Trunk",
+      "pivot": [
+        31.0,
+        27.0,
+        0.0
+      ],
+      "animated": false
+    },
+    {
+      "op": "add",
+      "component": "Trunk",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          27,
+          23,
+          0
+        ],
+        "maximum": [
+          36,
+          32,
+          31
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 12,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Trunk",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          28,
+          24,
+          30
+        ],
+        "maximum": [
+          35,
+          31,
+          49
+        ],
+        "wall": 0,
+        "bevel": 0
+      },
+      "palette": 12,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Trunk",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          22,
+          24,
+          0
+        ],
+        "maximum": [
+          29,
+          30,
+          5
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 12,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Trunk",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          34,
+          25,
+          0
+        ],
+        "maximum": [
+          42,
+          31,
+          4
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 12,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Trunk",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          28,
+          18,
+          0
+        ],
+        "maximum": [
+          34,
+          25,
+          4
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 12,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Trunk",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          29,
+          30,
+          0
+        ],
+        "maximum": [
+          35,
+          37,
+          5
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 12,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Trunk",
+      "selection": {
+        "kind": "pipe",
+        "points": [
+          [
+            30.0,
+            27.0,
+            24.0
+          ],
+          [
+            23.0,
+            27.0,
+            31.0
+          ],
+          [
+            17.0,
+            27.0,
+            34.0
+          ],
+          [
+            17.0,
+            27.0,
+            44.0
+          ]
+        ],
+        "radius": 2.5,
+        "wall": 0.0,
+        "square": true
+      },
+      "palette": 12,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Trunk",
+      "selection": {
+        "kind": "pipe",
+        "points": [
+          [
+            33.0,
+            28.0,
+            29.0
+          ],
+          [
+            39.0,
+            28.0,
+            36.0
+          ],
+          [
+            45.0,
+            28.0,
+            38.0
+          ],
+          [
+            45.0,
+            28.0,
+            48.0
+          ]
+        ],
+        "radius": 2.5,
+        "wall": 0.0,
+        "square": true
+      },
+      "palette": 12,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Trunk",
+      "selection": {
+        "kind": "pipe",
+        "points": [
+          [
+            31.0,
+            28.0,
+            35.0
+          ],
+          [
+            31.0,
+            37.0,
+            41.0
+          ],
+          [
+            31.0,
+            39.0,
+            50.0
+          ]
+        ],
+        "radius": 2.0,
+        "wall": 0.0,
+        "square": true
+      },
+      "palette": 12,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Trunk",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          27,
+          22,
+          6
+        ],
+        "maximum": [
+          29,
+          23,
+          17
+        ],
+        "wall": 0,
+        "bevel": 0
+      },
+      "palette": 13,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Trunk",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          30,
+          22,
+          19
+        ],
+        "maximum": [
+          31,
+          23,
+          26
+        ],
+        "wall": 0,
+        "bevel": 0
+      },
+      "palette": 19,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Trunk",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          35,
+          25,
+          8
+        ],
+        "maximum": [
+          36,
+          27,
+          22
+        ],
+        "wall": 0,
+        "bevel": 0
+      },
+      "palette": 13,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Trunk",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          31,
+          22,
+          9
+        ],
+        "maximum": [
+          34,
+          23,
+          12
+        ],
+        "wall": 0,
+        "bevel": 0
+      },
+      "palette": 18,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Trunk",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          32,
+          21,
+          10
+        ],
+        "maximum": [
+          33,
+          22,
+          11
+        ],
+        "wall": 0,
+        "bevel": 0
+      },
+      "palette": 13,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "create_component",
+      "name": "Canopy",
+      "pivot": [
+        31.0,
+        27.0,
+        43.0
+      ],
+      "animated": true
+    },
+    {
+      "op": "add",
+      "component": "Canopy",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          8,
+          18,
+          36
+        ],
+        "maximum": [
+          26,
+          37,
+          53
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 14,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Canopy",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          10,
+          19,
+          52
+        ],
+        "maximum": [
+          25,
+          35,
+          55
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 15,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Canopy",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          36,
+          18,
+          39
+        ],
+        "maximum": [
+          55,
+          36,
+          56
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 15,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Canopy",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          38,
+          20,
+          55
+        ],
+        "maximum": [
+          52,
+          34,
+          59
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 16,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Canopy",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          20,
+          29,
+          44
+        ],
+        "maximum": [
+          43,
+          49,
+          61
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 14,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Canopy",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          21,
+          12,
+          46
+        ],
+        "maximum": [
+          41,
+          31,
+          66
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 15,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Canopy",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          23,
+          14,
+          65
+        ],
+        "maximum": [
+          39,
+          29,
+          69
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 16,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Canopy",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          19,
+          24,
+          56
+        ],
+        "maximum": [
+          43,
+          43,
+          73
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 16,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Canopy",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          23,
+          27,
+          72
+        ],
+        "maximum": [
+          39,
+          40,
+          76
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 17,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Canopy",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          10,
+          16,
+          39
+        ],
+        "maximum": [
+          18,
+          19,
+          48
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 15,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Canopy",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          16,
+          17,
+          46
+        ],
+        "maximum": [
+          23,
+          19,
+          53
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 16,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Canopy",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          24,
+          10,
+          49
+        ],
+        "maximum": [
+          33,
+          13,
+          58
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 16,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Canopy",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          32,
+          11,
+          59
+        ],
+        "maximum": [
+          39,
+          14,
+          64
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 17,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Canopy",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          46,
+          16,
+          42
+        ],
+        "maximum": [
+          53,
+          19,
+          49
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 14,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Canopy",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          53,
+          23,
+          45
+        ],
+        "maximum": [
+          57,
+          31,
+          53
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 16,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Canopy",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          20,
+          39,
+          49
+        ],
+        "maximum": [
+          26,
+          46,
+          56
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 15,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "Canopy",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          36,
+          42,
+          55
+        ],
+        "maximum": [
+          43,
+          47,
+          62
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 15,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "create_component",
+      "name": "LeafTips",
+      "pivot": [
+        31.0,
+        27.0,
+        45.0
+      ],
+      "animated": true
+    },
+    {
+      "op": "add",
+      "component": "LeafTips",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          13,
+          25,
+          32
+        ],
+        "maximum": [
+          19,
+          32,
+          37
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 14,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "add",
+      "component": "LeafTips",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          45,
+          25,
+          35
+        ],
+        "maximum": [
+          51,
+          31,
+          40
+        ],
+        "wall": 0,
+        "bevel": 1
+      },
+      "palette": 14,
+      "material": "matte",
+      "overlap": "replace"
+    },
+    {
+      "op": "attach",
+      "name": "BaseNode",
+      "attachment": {
+        "component": "Trunk",
+        "position": [
+          31.0,
+          27.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "op": "attach",
+      "name": "FXNode",
+      "attachment": {
+        "component": "Canopy",
+        "position": [
+          31.0,
+          27.0,
+          65.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ]
+}

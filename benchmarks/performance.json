@@ -1,0 +1,130 @@
+{
+  "python": "3.12.11",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "assets": {
+    "slime-reactor": {
+      "occupied_voxels": 54532,
+      "exposed_faces": 25539,
+      "vertices": 3153,
+      "triangles": 4700,
+      "mesh_objects": 12,
+      "materials": 16,
+      "bounds_grid": [
+        [
+          6,
+          4,
+          0
+        ],
+        [
+          61,
+          46,
+          71
+        ]
+      ],
+      "dimensions": [
+        5.5,
+        4.2,
+        7.1000000000000005
+      ],
+      "load_seconds": 0.3177092000260018,
+      "mesh_seconds": 0.6203919000108726,
+      "tracemalloc_peak_bytes": 42268361,
+      "current_bytes": 30613844,
+      "occupancy_fraction": 0.23356976425438597,
+      "packed_dense_6byte_reference_bytes": 1400832
+    },
+    "campus-tree": {
+      "occupied_voxels": 35905,
+      "exposed_faces": 11382,
+      "vertices": 1160,
+      "triangles": 1762,
+      "mesh_objects": 3,
+      "materials": 8,
+      "bounds_grid": [
+        [
+          8,
+          10,
+          0
+        ],
+        [
+          57,
+          50,
+          76
+        ]
+      ],
+      "dimensions": [
+        4.9,
+        4.0,
+        7.6000000000000005
+      ],
+      "load_seconds": 0.24435539997648448,
+      "mesh_seconds": 0.2958171999780461,
+      "tracemalloc_peak_bytes": 27106657,
+      "current_bytes": 19832261,
+      "occupancy_fraction": 0.12522670200892858,
+      "packed_dense_6byte_reference_bytes": 1720320
+    },
+    "autonomous-slime-reactor": {
+      "occupied_voxels": 52223,
+      "exposed_faces": 34050,
+      "vertices": 3927,
+      "triangles": 6078,
+      "mesh_objects": 13,
+      "materials": 14,
+      "bounds_grid": [
+        [
+          4,
+          8,
+          2
+        ],
+        [
+          62,
+          63,
+          64
+        ]
+      ],
+      "dimensions": [
+        5.800000000000001,
+        5.5,
+        6.2
+      ],
+      "load_seconds": 0.3366782999946736,
+      "mesh_seconds": 0.7903426000266336,
+      "tracemalloc_peak_bytes": 40528752,
+      "current_bytes": 29163566,
+      "occupancy_fraction": 0.19921493530273438,
+      "packed_dense_6byte_reference_bytes": 1572864
+    },
+    "autonomous-campus-tree": {
+      "occupied_voxels": 35180,
+      "exposed_faces": 13876,
+      "vertices": 2357,
+      "triangles": 3264,
+      "mesh_objects": 2,
+      "materials": 10,
+      "bounds_grid": [
+        [
+          4,
+          14,
+          2
+        ],
+        [
+          60,
+          52,
+          62
+        ]
+      ],
+      "dimensions": [
+        5.6000000000000005,
+        3.8000000000000003,
+        6.0
+      ],
+      "load_seconds": 0.34458979999180883,
+      "mesh_seconds": 0.5056661000126041,
+      "tracemalloc_peak_bytes": 26495818,
+      "current_bytes": 19595909,
+      "occupancy_fraction": 0.1342010498046875,
+      "packed_dense_6byte_reference_bytes": 1572864
+    }
+  }
+}

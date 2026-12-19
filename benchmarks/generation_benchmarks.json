@@ -1,0 +1,284 @@
+{
+  "sessions_telemetry": {
+    "create-a-single-game-ready-3d-model-of-a-bubbling-slime--20261117-151646-bae194": {
+      "session_id": "create-a-single-game-ready-3d-model-of-a-bubbling-slime--20261117-151646-bae194",
+      "status": "awaiting-human-visual-review",
+      "iterations_run": 6,
+      "best_iteration": 6,
+      "first_pass_score": 6.4,
+      "final_score": 7.4,
+      "best_score": 7.4,
+      "score_history": [
+        6.4,
+        5.7,
+        6.4,
+        6.8,
+        7.2,
+        7.4
+      ],
+      "calls_reported": 13,
+      "active_seconds": 859.31,
+      "reported_reserved_tokens": 3293315,
+      "reconciled_actual_tokens": {
+        "total_tokens": 477670,
+        "input_tokens": 458292,
+        "cached_input_tokens": 32768,
+        "uncached_input_tokens": 425524,
+        "cached_input_proportion": 0.0715,
+        "output_tokens": 19378,
+        "reasoning_tokens": 0,
+        "concept_input_tokens": 51495,
+        "concept_cached_tokens": 32768,
+        "concept_output_tokens": 637,
+        "tool_calls_with_telemetry": 12,
+        "inflation_ratio_vs_actual": 6.89
+      }
+    },
+    "create-a-single-game-ready-3d-model-of-a-bubbling-slime--20261117-063052-e8ab14": {
+      "session_id": "create-a-single-game-ready-3d-model-of-a-bubbling-slime--20261117-063052-e8ab14",
+      "status": "interrupted",
+      "iterations_run": 4,
+      "best_iteration": 3,
+      "first_pass_score": 6.2,
+      "final_score": 7.2,
+      "best_score": 7.2,
+      "score_history": [
+        6.2,
+        6.9,
+        7.2
+      ],
+      "calls_reported": 9,
+      "active_seconds": 534.05,
+      "reported_reserved_tokens": 2020316,
+      "reconciled_actual_tokens": {
+        "total_tokens": 297810,
+        "input_tokens": 283061,
+        "cached_input_tokens": 18048,
+        "uncached_input_tokens": 265013,
+        "cached_input_proportion": 0.0638,
+        "output_tokens": 14749,
+        "reasoning_tokens": 0,
+        "concept_input_tokens": 38450,
+        "concept_cached_tokens": 18048,
+        "concept_output_tokens": 565,
+        "tool_calls_with_telemetry": 7,
+        "inflation_ratio_vs_actual": 6.78
+      }
+    },
+    "autonomous-slime-reactor": {
+      "session_id": "autonomous-slime-reactor",
+      "status": "awaiting-human-visual-review",
+      "iterations_run": 6,
+      "best_iteration": 5,
+      "first_pass_score": 6.2,
+      "final_score": 7.2,
+      "best_score": 7.2,
+      "score_history": [
+        6.2,
+        6.2,
+        6.6,
+        6.9,
+        7.2,
+        7.2
+      ],
+      "calls_reported": 14,
+      "active_seconds": 0.0,
+      "reported_reserved_tokens": 3845308,
+      "reconciled_actual_tokens": {
+        "total_tokens": 634427,
+        "input_tokens": 610243,
+        "cached_input_tokens": 73600,
+        "uncached_input_tokens": 536643,
+        "cached_input_proportion": 0.1206,
+        "output_tokens": 24184,
+        "reasoning_tokens": 28,
+        "concept_input_tokens": 113015,
+        "concept_cached_tokens": 73600,
+        "concept_output_tokens": 827,
+        "tool_calls_with_telemetry": 13,
+        "inflation_ratio_vs_actual": 6.06
+      }
+    },
+    "autonomous-campus-tree": {
+      "session_id": "autonomous-campus-tree",
+      "status": "awaiting-human-visual-review",
+      "iterations_run": 6,
+      "best_iteration": 3,
+      "first_pass_score": 6.8,
+      "final_score": 7.0,
+      "best_score": 7.1,
+      "score_history": [
+        6.8,
+        7.0,
+        7.1,
+        7.0,
+        7.0,
+        7.0
+      ],
+      "calls_reported": 13,
+      "active_seconds": 0.0,
+      "reported_reserved_tokens": 2782319,
+      "reconciled_actual_tokens": {
+        "total_tokens": 477030,
+        "input_tokens": 458038,
+        "cached_input_tokens": 18048,
+        "uncached_input_tokens": 439990,
+        "cached_input_proportion": 0.0394,
+        "output_tokens": 18992,
+        "reasoning_tokens": 0,
+        "concept_input_tokens": 63863,
+        "concept_cached_tokens": 18048,
+        "concept_output_tokens": 507,
+        "tool_calls_with_telemetry": 12,
+        "inflation_ratio_vs_actual": 5.83
+      }
+    }
+  },
+  "context_compaction_vs_baseline": {
+    "create-a-single-game-ready-3d-model-of-a-bubbling-slime--20261117-151646-bae194": {
+      "apply_targeted_refinement": {
+        "baseline_calls": 5,
+        "baseline_avg_payload_bytes": 61780,
+        "baseline_max_payload_bytes": 72516,
+        "baseline_avg_context_bytes": 46019,
+        "baseline_max_context_bytes": 56755,
+        "revised_payload_bytes": 26405,
+        "revised_context_bytes": 11997,
+        "payload_reduction_pct": 57.3,
+        "context_reduction_pct": 73.9
+      },
+      "evaluate_actual_geometry": {
+        "baseline_calls": 6,
+        "baseline_avg_payload_bytes": 27038,
+        "baseline_max_payload_bytes": 28114,
+        "baseline_avg_context_bytes": 24974,
+        "baseline_max_context_bytes": 26050,
+        "revised_payload_bytes": 14462,
+        "revised_context_bytes": 11202,
+        "payload_reduction_pct": 46.5,
+        "context_reduction_pct": 55.1
+      },
+      "submit_modeling_plan": {
+        "baseline_calls": 1,
+        "baseline_avg_payload_bytes": 20430,
+        "baseline_max_payload_bytes": 20430,
+        "baseline_avg_context_bytes": 2112,
+        "baseline_max_context_bytes": 2112,
+        "revised_payload_bytes": 20681,
+        "revised_context_bytes": 3443,
+        "payload_reduction_pct": -1.2,
+        "context_reduction_pct": -63.0
+      }
+    },
+    "create-a-single-game-ready-3d-model-of-a-bubbling-slime--20261117-063052-e8ab14": {
+      "evaluate_actual_geometry": {
+        "baseline_calls": 4,
+        "baseline_avg_payload_bytes": 27247,
+        "baseline_max_payload_bytes": 28828,
+        "baseline_avg_context_bytes": 25183,
+        "baseline_max_context_bytes": 26764,
+        "revised_payload_bytes": 14109,
+        "revised_context_bytes": 10849,
+        "payload_reduction_pct": 48.2,
+        "context_reduction_pct": 56.9
+      },
+      "submit_modeling_plan": {
+        "baseline_calls": 1,
+        "baseline_avg_payload_bytes": 19746,
+        "baseline_max_payload_bytes": 19746,
+        "baseline_avg_context_bytes": 1428,
+        "baseline_max_context_bytes": 1428,
+        "revised_payload_bytes": 19997,
+        "revised_context_bytes": 2759,
+        "payload_reduction_pct": -1.3,
+        "context_reduction_pct": -93.2
+      },
+      "apply_targeted_refinement": {
+        "baseline_calls": 3,
+        "baseline_avg_payload_bytes": 66861,
+        "baseline_max_payload_bytes": 75339,
+        "baseline_avg_context_bytes": 51100,
+        "baseline_max_context_bytes": 59578,
+        "revised_payload_bytes": 25922,
+        "revised_context_bytes": 11514,
+        "payload_reduction_pct": 61.2,
+        "context_reduction_pct": 77.5
+      }
+    }
+  },
+  "chunky_modeling_benchmark": {
+    "step_1_sculpted": {
+      "occupied_voxels": 36044,
+      "exposed_faces": 16478,
+      "vertices": 1341,
+      "triangles": 2156,
+      "mesh_objects": 4,
+      "materials": 5,
+      "bounds_grid": [
+        [
+          6,
+          10,
+          2
+        ],
+        [
+          58,
+          54,
+          46
+        ]
+      ],
+      "dimensions": [
+        5.2,
+        4.4,
+        4.4
+      ],
+      "glass_2x2_alignment_pct": 66.0
+    },
+    "step_2_chunky_32_on_64": {
+      "occupied_voxels": 36592,
+      "exposed_faces": 16888,
+      "vertices": 528,
+      "triangles": 840,
+      "mesh_objects": 4,
+      "materials": 5,
+      "bounds_grid": [
+        [
+          6,
+          10,
+          2
+        ],
+        [
+          58,
+          54,
+          46
+        ]
+      ],
+      "dimensions": [
+        5.2,
+        4.4,
+        4.4
+      ],
+      "glass_2x2_alignment_pct": 100.0
+    }
+  },
+  "adaptive_ceiling_simulation_on_baselines": {
+    "autonomous-campus-tree": {
+      "baseline_passes": 6,
+      "baseline_best_pass": 3,
+      "baseline_best_score": 7.1,
+      "standard_preset_max_passes": 3,
+      "plateau_rule": "stops if 2 consecutive passes gain < 0.2",
+      "simulated_standard_passes": 3,
+      "simulated_best_score": 7.1,
+      "calls_saved": 6
+    },
+    "create-a-single-game-ready-3d-model-of-a-bubbling-slime--20261117-151646-bae194": {
+      "baseline_passes": 6,
+      "baseline_best_pass": 6,
+      "baseline_best_score": 7.4,
+      "standard_preset_max_passes": 3,
+      "simulated_standard_passes": 3,
+      "simulated_standard_calls": 7,
+      "baseline_calls": 13
+    }
+  }
+}

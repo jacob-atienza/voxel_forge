@@ -1,0 +1,417 @@
+{
+  "coordinate_frame": "auto",
+  "name": "mutate-a-lab",
+  "description": "A chunky, stylized mad-scientist test tube stand. Features an octagonal charcoal base with lime trim, a thick glass tube with bubbling lime liquid and a cyan glowing core, finished with a rubber stopper and metallic pressure valve.",
+  "dominant_silhouette": "A low-poly, weighted, octagonal base transitioning into a vertical cylinder, capped with a modest mechanical stopper.",
+  "component_hierarchy": [
+    "Base",
+    "Tube_Glass",
+    "Liquid_Content",
+    "Stopper_Assembly"
+  ],
+  "major_geometric_masses": [
+    "Octagonal Base",
+    "Central Tube",
+    "Cylindrical Stopper"
+  ],
+  "relative_dimensions": "Base is 32x32x8, Tube is 16x16x32, Stopper is 12x12x4.",
+  "spatial_relationships": [
+    "Base at the bottom, tube centered on base, stopper on top of tube."
+  ],
+  "effective_artistic_resolution": [
+    32,
+    32,
+    32
+  ],
+  "proportions": "Collectable toy proportions; chunky and sturdy.",
+  "visible_surfaces": "All sides (top, bottom, sides).",
+  "inferred_hidden_surfaces": "Underside of the base.",
+  "symmetry": "Octagonal radial symmetry on the base; cylindrical rotational symmetry for the tube.",
+  "hollow_and_transparent_regions": "The glass tube is a thin-walled hollow cylinder.",
+  "detail_hierarchy": [
+    "Base trim (neon lime)",
+    "Glass tube (translucent)",
+    "Liquid core (cyan)",
+    "Bubbles (translucent)",
+    "Valve (metallic)"
+  ],
+  "mechanical_details": [],
+  "decorative_details": [],
+  "components": [
+    {
+      "name": "Base",
+      "purpose": "Support structure",
+      "bounds": [
+        [
+          -16,
+          -16,
+          0
+        ],
+        [
+          16,
+          16,
+          8
+        ]
+      ],
+      "animated": false,
+      "attachment_notes": ""
+    },
+    {
+      "name": "Tube",
+      "purpose": "Glass container",
+      "bounds": [
+        [
+          -8,
+          -8,
+          8
+        ],
+        [
+          8,
+          8,
+          40
+        ]
+      ],
+      "animated": false,
+      "attachment_notes": ""
+    },
+    {
+      "name": "Content",
+      "purpose": "Visual effects (liquid/core)",
+      "bounds": [
+        [
+          -6,
+          -6,
+          10
+        ],
+        [
+          6,
+          6,
+          38
+        ]
+      ],
+      "animated": true,
+      "attachment_notes": ""
+    },
+    {
+      "name": "Stopper",
+      "purpose": "Cap and valve",
+      "bounds": [
+        [
+          -6,
+          -6,
+          40
+        ],
+        [
+          6,
+          6,
+          44
+        ]
+      ],
+      "animated": false,
+      "attachment_notes": ""
+    }
+  ],
+  "animatable_components": [],
+  "gameplay_attachment_requirements": [],
+  "prohibited_visual_characteristics": [],
+  "spatial_constraints": [
+    "Align all major structural masses to 2-voxel grid",
+    "Keep inside 64^3 bounds"
+  ],
+  "visual_objectives": [
+    "Clean, readable low-poly silhouette",
+    "Vibrant, cohesive color palette",
+    "Distinct glass/liquid contrast"
+  ],
+  "palette": [
+    "#344B50",
+    "#A9D577",
+    "#82BBA5",
+    "#EE9C88",
+    "#202020",
+    "#00FFFF"
+  ],
+  "materials": {
+    "charcoal": {
+      "name": "matte",
+      "opacity": 1.0,
+      "roughness": 0.8,
+      "emission": 0.0
+    },
+    "lime": {
+      "name": "matte",
+      "opacity": 1.0,
+      "roughness": 0.8,
+      "emission": 0.0
+    },
+    "glass": {
+      "name": "matte",
+      "opacity": 0.2,
+      "roughness": 0.8,
+      "emission": 0.0
+    },
+    "liquid": {
+      "name": "matte",
+      "opacity": 1.0,
+      "roughness": 0.8,
+      "emission": 0.0
+    },
+    "glow": {
+      "name": "matte",
+      "opacity": 1.0,
+      "roughness": 0.8,
+      "emission": 0.8
+    }
+  },
+  "attachments": {},
+  "initial_commands": [
+    {
+      "op": "define_palette",
+      "colors": [
+        "#344B50",
+        "#A9D577",
+        "#82BBA5",
+        "#EE9C88",
+        "#202020",
+        "#00FFFF"
+      ]
+    },
+    {
+      "op": "define_material",
+      "identifier": "matte",
+      "material": {
+        "name": "matte",
+        "opacity": 1.0,
+        "roughness": 0.8,
+        "emission": 0.0
+      }
+    },
+    {
+      "op": "define_material",
+      "identifier": "glass",
+      "material": {
+        "name": "glass",
+        "opacity": 0.2,
+        "roughness": 0.8,
+        "emission": 0.0
+      }
+    },
+    {
+      "op": "define_material",
+      "identifier": "glow",
+      "material": {
+        "name": "glow",
+        "opacity": 1.0,
+        "roughness": 0.8,
+        "emission": 0.8
+      }
+    },
+    {
+      "op": "create_component",
+      "name": "Base",
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "animated": false
+    },
+    {
+      "op": "add",
+      "component": "Base",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          -16,
+          -16,
+          0
+        ],
+        "maximum": [
+          16,
+          16,
+          8
+        ],
+        "wall": 0,
+        "bevel": 0,
+        "rounding": 0,
+        "step": 2
+      },
+      "palette": 0,
+      "material": null,
+      "overlap": "merge",
+      "clear_component": false
+    },
+    {
+      "op": "add",
+      "component": "Base",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          -16,
+          -16,
+          6
+        ],
+        "maximum": [
+          16,
+          16,
+          8
+        ],
+        "wall": 0,
+        "bevel": 0,
+        "rounding": 0,
+        "step": 2
+      },
+      "palette": 1,
+      "material": null,
+      "overlap": "merge",
+      "clear_component": false
+    },
+    {
+      "op": "create_component",
+      "name": "Tube",
+      "pivot": [
+        0.0,
+        0.0,
+        8.0
+      ],
+      "animated": false
+    },
+    {
+      "op": "add",
+      "component": "Tube",
+      "selection": {
+        "kind": "cylinder",
+        "center": [
+          0.0,
+          0.0
+        ],
+        "radius": 8.0,
+        "start": 8,
+        "end": 40,
+        "axis": 2,
+        "wall": 0.0,
+        "step": 2
+      },
+      "palette": 2,
+      "material": "glass",
+      "overlap": "merge",
+      "clear_component": false
+    },
+    {
+      "op": "hollow",
+      "component": "Tube",
+      "thickness": 1,
+      "selection": null
+    },
+    {
+      "op": "create_component",
+      "name": "Content",
+      "pivot": [
+        0.0,
+        0.0,
+        8.0
+      ],
+      "animated": true
+    },
+    {
+      "op": "add",
+      "component": "Content",
+      "selection": {
+        "kind": "cylinder",
+        "center": [
+          0.0,
+          0.0
+        ],
+        "radius": 6.0,
+        "start": 10,
+        "end": 30,
+        "axis": 2,
+        "wall": 0.0,
+        "step": 2
+      },
+      "palette": 1,
+      "material": null,
+      "overlap": "merge",
+      "clear_component": false
+    },
+    {
+      "op": "add",
+      "component": "Content",
+      "selection": {
+        "kind": "ellipsoid",
+        "center": [
+          0.0,
+          0.0,
+          12.0
+        ],
+        "radii": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "wall": 0.0,
+        "step": 2
+      },
+      "palette": 5,
+      "material": "glow",
+      "overlap": "merge",
+      "clear_component": false
+    },
+    {
+      "op": "create_component",
+      "name": "Stopper",
+      "pivot": [
+        0.0,
+        0.0,
+        40.0
+      ],
+      "animated": false
+    },
+    {
+      "op": "add",
+      "component": "Stopper",
+      "selection": {
+        "kind": "cylinder",
+        "center": [
+          0.0,
+          0.0
+        ],
+        "radius": 6.0,
+        "start": 40,
+        "end": 44,
+        "axis": 2,
+        "wall": 0.0,
+        "step": 2
+      },
+      "palette": 4,
+      "material": null,
+      "overlap": "merge",
+      "clear_component": false
+    },
+    {
+      "op": "add",
+      "component": "Stopper",
+      "selection": {
+        "kind": "box",
+        "minimum": [
+          -2,
+          -2,
+          44
+        ],
+        "maximum": [
+          2,
+          2,
+          46
+        ],
+        "wall": 0,
+        "bevel": 0,
+        "rounding": 0,
+        "step": 1
+      },
+      "palette": 3,
+      "material": null,
+      "overlap": "merge",
+      "clear_component": false
+    }
+  ]
+}

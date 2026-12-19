@@ -1,0 +1,627 @@
+[
+  {
+    "op": "remove",
+    "component": "Pipe",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        0,
+        0,
+        0
+      ],
+      "maximum": [
+        64,
+        48,
+        76
+      ]
+    }
+  },
+  {
+    "op": "add",
+    "component": "Pipe",
+    "selection": {
+      "kind": "pipe",
+      "points": [
+        [
+          47,
+          32,
+          49
+        ],
+        [
+          47,
+          32,
+          64
+        ],
+        [
+          43,
+          32,
+          68
+        ],
+        [
+          33,
+          32,
+          68
+        ],
+        [
+          28,
+          32,
+          63
+        ],
+        [
+          28,
+          30,
+          59
+        ]
+      ],
+      "radius": 1.8,
+      "square": true
+    },
+    "palette": 0,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Pipe",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        44,
+        29,
+        50
+      ],
+      "maximum": [
+        50,
+        35,
+        52
+      ]
+    },
+    "palette": 2,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Pipe",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        44,
+        29,
+        59
+      ],
+      "maximum": [
+        50,
+        35,
+        61
+      ]
+    },
+    "palette": 2,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Pipe",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        35,
+        29,
+        65
+      ],
+      "maximum": [
+        36,
+        35,
+        71
+      ]
+    },
+    "palette": 2,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Pipe",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        36,
+        29,
+        65
+      ],
+      "maximum": [
+        37,
+        35,
+        71
+      ]
+    },
+    "palette": 3,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Pipe",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        38,
+        29,
+        65
+      ],
+      "maximum": [
+        39,
+        35,
+        71
+      ]
+    },
+    "palette": 2,
+    "overlap": "replace"
+  },
+  {
+    "op": "create_component",
+    "name": "RearServicePanel"
+  },
+  {
+    "op": "add",
+    "component": "RearServicePanel",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        14,
+        42,
+        10
+      ],
+      "maximum": [
+        35,
+        44,
+        18
+      ]
+    },
+    "palette": 2,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "RearServicePanel",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        16,
+        44,
+        11
+      ],
+      "maximum": [
+        33,
+        45,
+        17
+      ]
+    },
+    "palette": 4,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "RearServicePanel",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        18,
+        45,
+        12
+      ],
+      "maximum": [
+        31,
+        46,
+        13
+      ]
+    },
+    "palette": 3,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "RearServicePanel",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        18,
+        45,
+        14
+      ],
+      "maximum": [
+        31,
+        46,
+        15
+      ]
+    },
+    "palette": 3,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "RearServicePanel",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        15,
+        44,
+        11
+      ],
+      "maximum": [
+        16,
+        45,
+        12
+      ]
+    },
+    "palette": 3,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "RearServicePanel",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        15,
+        44,
+        16
+      ],
+      "maximum": [
+        16,
+        45,
+        17
+      ]
+    },
+    "palette": 3,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "RearServicePanel",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        33,
+        44,
+        11
+      ],
+      "maximum": [
+        34,
+        45,
+        12
+      ]
+    },
+    "palette": 3,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "RearServicePanel",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        33,
+        44,
+        16
+      ],
+      "maximum": [
+        34,
+        45,
+        17
+      ]
+    },
+    "palette": 3,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "RearServicePanel",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        43,
+        42,
+        11
+      ],
+      "maximum": [
+        52,
+        44,
+        17
+      ]
+    },
+    "palette": 1,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "RearServicePanel",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        45,
+        44,
+        12
+      ],
+      "maximum": [
+        46,
+        45,
+        16
+      ]
+    },
+    "palette": 2,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "RearServicePanel",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        49,
+        44,
+        12
+      ],
+      "maximum": [
+        50,
+        45,
+        16
+      ]
+    },
+    "palette": 2,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "ControlTower",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        54,
+        28,
+        29
+      ],
+      "maximum": [
+        55,
+        37,
+        39
+      ]
+    },
+    "palette": 2,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "ControlTower",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        55,
+        30,
+        30
+      ],
+      "maximum": [
+        56,
+        35,
+        31
+      ]
+    },
+    "palette": 3,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "ControlTower",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        55,
+        30,
+        33
+      ],
+      "maximum": [
+        56,
+        35,
+        34
+      ]
+    },
+    "palette": 3,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "ControlTower",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        55,
+        30,
+        36
+      ],
+      "maximum": [
+        56,
+        35,
+        37
+      ]
+    },
+    "palette": 3,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "ControlTower",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        42,
+        39,
+        28
+      ],
+      "maximum": [
+        52,
+        40,
+        39
+      ]
+    },
+    "palette": 2,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "ControlTower",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        43,
+        40,
+        29
+      ],
+      "maximum": [
+        51,
+        41,
+        38
+      ]
+    },
+    "palette": 4,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "ControlTower",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        44,
+        41,
+        34
+      ],
+      "maximum": [
+        50,
+        42,
+        36
+      ]
+    },
+    "palette": 8,
+    "overlap": "replace"
+  },
+  {
+    "op": "create_component",
+    "name": "Rotor",
+    "pivot": [
+      47,
+      42,
+      31
+    ],
+    "animated": true
+  },
+  {
+    "op": "add",
+    "component": "Rotor",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        45,
+        41,
+        30
+      ],
+      "maximum": [
+        49,
+        43,
+        32
+      ]
+    },
+    "palette": 3,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Rotor",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        46,
+        42,
+        28
+      ],
+      "maximum": [
+        48,
+        44,
+        34
+      ]
+    },
+    "palette": 7,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "ControlTower",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        41,
+        24,
+        39
+      ],
+      "maximum": [
+        42,
+        25,
+        41
+      ]
+    },
+    "palette": 3,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        18,
+        24,
+        61
+      ],
+      "maximum": [
+        21,
+        28,
+        63
+      ]
+    },
+    "palette": 3,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        27,
+        24,
+        61
+      ],
+      "maximum": [
+        30,
+        28,
+        63
+      ]
+    },
+    "palette": 3,
+    "overlap": "replace"
+  },
+  {
+    "op": "add",
+    "component": "Chamber",
+    "selection": {
+      "kind": "box",
+      "minimum": [
+        18,
+        24,
+        63
+      ],
+      "maximum": [
+        30,
+        28,
+        65
+      ]
+    },
+    "palette": 2,
+    "overlap": "replace"
+  }
+]
